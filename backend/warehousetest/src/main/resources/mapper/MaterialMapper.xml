@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.example.warehousetest.mapper.MaterialMapper">
+    <select id="getMaterial" resultType="Material">
+        select material_id, mat_category_id, material_name, unit, safe_stock, current_stock
+        from material
+        where is_delete = 0
+    </select>
+</mapper>
