@@ -1,0 +1,9 @@
+#前端
+vue01/node_modules/
+vue01/dist/
+
+#后端
+backend/warehousetest/node_modules/
+backend/warehousetest/target/
+# 不让真实配置文件上传github
+backend/warehousetest/src/main/resources/application.properties
